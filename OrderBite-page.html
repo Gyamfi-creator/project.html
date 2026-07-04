@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+<style>
+  .body-page{
+    max-height: 100vh;
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+    background-color: #F3F4F4;
+  }
+
+
+
+  @media (max-width:600px) {
+     .container-div{
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 20px;
+    align-items: baseline;
+  }
+
+  
+  .img-avatar{
+    width: 50px;
+    height: auto;
+    border-radius: 2px;
+  }
+
+  .location-div{
+    position: relative;
+    display: flex;
+  }
+
+  .location-place{
+    margin-bottom: 10px;
+  }
+
+  .button-menu{
+    width: 60px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+  }
+  .button-menu:hover{
+    background-color: green;
+    border-radius: 4px;
+  }
+  
+  
+  .salute{
+    margin-left: 50px;
+    color: green;
+    font-size: 20px;
+    position: relative;
+  }
+
+  .find-food{
+    margin-left: 50px;
+   font-size: 60px;
+   position: absolute;
+    top: -20px;
+
+  }
+
+  .into-div{
+    position: relative;
+  }
+  
+.input{
+  margin-top: 80px;
+  margin-left: 50px;
+  padding-right: 250px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  position: relative;
+  border: none;
+  border-radius: 4px;
+}
+
+.search-icon{
+  position: absolute;
+  top: 140px;
+  right: 400px;
+
+}
+.input::placeholder{
+  padding-left: 50px;
+  font-size: large;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.service-menu{
+  display: flex;
+  justify-content: space-between;
+  margin-left: 50px;
+  margin-right: 20px; 
+  
+}
+
+.services{
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.services:hover{
+  color: green;
+  font-size: 22px;
+}
+.food-layout{
+  display: flex;
+  justify-content: space-between;
+  margin-left: 50px;
+  margin-right: 20px;
+  gap: 10px;
+
+}
+.food-icon{
+  height: 160px;
+  width: 140px;
+  border-radius: 50px;
+  border-radius: 4px;
+  
+}
+
+.food{
+  background-color: aquamarine;
+  
+}
+  }
+ 
+</style>
+</head>
+
+
+
+<body class="body-page">
+  <div class="container-div">
+    <div>
+      <!--  MENU-BAR-->
+      <button class="button-menu">
+        <svg  width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Top line -->
+  <line x1="5" y1="10" x2="35" y2="10" stroke="black" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Middle shorter line -->
+  <line x1="12" y1="20" x2="28" y2="20" stroke="black" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Bottom line -->
+  <line x1="5" y1="30" x2="35" y2="30" stroke="black" stroke-width="3" stroke-linecap="round"/>
+</svg>
+      </button>
+    </div>
+    <div class="location-div">
+      <svg class="location" width="20" height="30" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Location pin -->
+  <path 
+    d="M20 36C20 36 32 24.5 32 16C32 9.37 26.63 4 20 4C13.37 4 8 9.37 8 16C8 24.5 20 36 20 36Z" 
+    stroke="black" 
+    stroke-width="2.5" 
+    stroke-linecap="round" 
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner circle -->
+  <circle 
+    cx="20" 
+    cy="16" 
+    r="5" 
+    stroke="black" 
+    stroke-width="2.5"
+  />
+</svg>
+<p class="location-place"> Accra, Ghana</p>
+</div>
+<div>
+  <img class="img-avatar" src="images/channels4_profile.jpg" alt="">
+</div>
+  </div>
+  <div class="into-div">
+ <p class="salute">
+    Hi Gyamfi
+  </p>
+  <p class="find-food">
+    Find your food
+  </p>
+  <div>
+    <input class="input" type="text" placeholder="search  food">
+    <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+  <path d="M21 21l-5-5m2-6a7 7 0 11-14 0 7 7 0 0114 0z"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+</svg>
+  </div>
+  </div>  
+ <div class="service-menu">
+  <p class="services">Food</p>
+  <p class="services">Fruits</p>
+  <p class="services">Vegetables</p>
+  <p class="services">Grocery</p>
+ </div>
+ <div class="food-layout">
+  <div class="food">
+    <img class="food-icon" src="images/31c50c14e9aa253a1eb6f460c53235ce.jpg" alt="">
+  </div>
+  <div class="food">
+    <img class="food-icon" src="images/3373f1214a1a7dcebedd5ad9f1d6dce0.jpg" alt="">
+  </div>
+  <div class="food">
+    <img class="food-icon" src="images/icon-page.jpg" alt="">
+  </div>
+ </div>
+</body>
+</html>

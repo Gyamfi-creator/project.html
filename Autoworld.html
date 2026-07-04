@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoWorld</title>
+  <style>
+    .body{
+      margin: 0;
+      padding: 0;
+      box-sizing: 0;
+      height: 10000px;
+    }
+
+    .logo{
+      width: 50px;
+      border-radius: 4px;
+      height: 40px;
+      margin-top: 6px;
+      margin-left: 15px;
+    }
+      
+   
+
+      .header-page {
+      display: flex;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: white;
+
+    
+
+    }
+    
+
+    .nav-bar{
+      margin-left: 100px;
+      gap: 30px;
+      display: flex;
+     
+    }
+
+    .nav-link{
+      text-decoration: none;
+      font-family: 'Courier New', Courier, monospace;
+      color: black;
+      font-weight: bold;
+      
+    }
+
+    .nav-link:hover{
+      text-decoration:2px red underline;
+
+    }
+
+    .nav-get{
+      text-decoration: none;
+      border: 2px solid red;
+      height: 26px;
+      border-radius: 4px;
+      background-color: red;
+      color: white;
+    
+    }
+
+    .car-brand{
+     width: 100%;
+     height: 40%;
+     object-fit: contain;
+     position: relative;
+    }
+
+    .info{
+      position: absolute;
+      top: 100px;
+    }
+
+    .exceptional-cars,
+    .exceptional-experience,
+    .find-your,
+    .perfect-match,
+    .shop-quality,
+    .pre-owned{
+      color: white;
+    }
+
+     .exceptional-experience{
+      margin-left: 20px;
+     }
+
+    .exceptional-cars{
+      color: red;
+      margin-left: 20px;
+    }
+    
+    .find-your{
+      font-size: 60px;
+      margin-top: 20px;
+      margin-left: 20px;
+    }
+
+    .perfect-match{
+      font-size: 60px;
+      margin-top: -50px;
+      font-weight: bold;
+      color: red;
+      margin-left: 20px;
+    }
+
+    .pre-owned{
+      margin-left: 20px;
+    }
+   
+    .shop-quality{
+      margin-top: -40px;
+      margin-left: 20px;
+    }
+
+    .buttons{
+      padding-top:10px;
+      padding-bottom:10px;
+      padding-left: 4px;
+      padding-right: 4px;
+      color: white;
+      border-radius: 4px;
+      border: 1px solid white;
+    }
+
+    .button-page{
+      display: flex;
+      gap: 10px;
+      margin-left: 20px;
+    }
+
+    .types-brands{
+      position: absolute;
+      display: flex;
+      gap: 20px;
+      margin-left: 100px;
+      background-color:black;
+      color: white;
+      padding-left: 6px;
+      padding-right: 6px;
+      border-radius: 4px;
+      padding-top: 20px;
+      bottom: -130px;
+    }
+    
+    .search-advance{
+      margin-top: 50px;
+    }
+
+    .placeholder,
+    .placeholder-search{
+      padding-top: 4px;
+      padding-bottom: 4px;
+      padding-right: 4px;
+      padding-left: 4px;
+    }
+
+    .placeholder-search{
+      color:red;
+    }
+
+    .buttons:hover{
+      background-color: red;
+      font-size:bold ;
+    }
+
+    .shop-inven{
+      color: red;
+      display: flex;
+      justify-content: center;
+    }
+
+    .popular-picks{
+      display: flex;
+      font-size: 50px;
+     justify-content: center;
+      margin-top: 20px;
+    }
+
+    .brands{
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      margin-bottom:20px;
+    }
+   
+    .car-types{
+      text-decoration: none;
+    
+    }
+
+    .container-cars{
+      display: flex;
+      gap: 10px;
+      margin-left: 10px;
+    }
+      
+
+    .container-second{
+      display: flex;
+      gap: 10px;
+      margin-left: 10px;
+      margin-top: 15px;
+    
+    }
+
+    .cars-avaliable{
+      width: 300px;
+    }
+
+  .brands-container{
+    border: 2px solid gainsboro;
+    border-radius: 4px;
+    position: relative;
+    height: 380px;
+  }
+
+  .brands-second{
+     border: 2px solid gainsboro;
+    border-radius: 4px;
+    position: relative;
+    height: 380px;
+  }
+
+.name-cars{
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+ .cars-year{
+  position: absolute;
+  top: -10px;
+  color: white;
+  left: 4px;
+  background-color: black;
+  padding-left: 4px;
+  padding-right: 4px;
+  border: 2px;
+  border-radius: 4px;
+  font-weight: bold;
+ }
+
+ .cars-prices{
+  margin-left: 10px;
+  font-weight: bold;
+ }
+
+.inventory{
+  padding-top: 8px;
+  padding-bottom: 8px;
+  margin-top: 20px;
+  
+
+}
+ 
+.inven{
+  display: flex;
+  justify-content: center;
+}
+
+.details-car{
+  position: absolute;
+  bottom: -8px;
+  left: 180px;
+  font-size: 14px;
+  color:red;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.details-car:hover{
+  background-color: red;
+  color: white;
+}
+ </style>
+
+</head>
+<body class="body">
+  <div class="header-page">
+       <div>
+      <img class="logo" src="images/Designer.jpg" alt="">
+    </div>
+    <div class="nav-bar">
+      <a class="nav-link" href="home">HOME</a>
+      <a class="nav-link" href="invertory">INVENTORY</a>
+      <a class="nav-link" href="shop by type">SHOP BY TYPE</a>
+      <a class="nav-link" href="financing">FINANCING</a>
+      <a class="nav-link" href="specials">SPECIALS</a>
+      <a class="nav-link" href="service-parts">SERVICE &amp; PARTS</a>
+      <a class="nav-link" href="about us">ABOUT US</a>
+      <a class="nav-link" href="contact">CONTACT</a>
+      <a class="nav-get" href="get pre-approved">GET PRE-APPROVED</a>
+    </div>
+  </div>
+   
+  <div>
+     <img class="car-brand" src="images/bugatti-car.jpg" alt="">
+    <div class="info">
+      <p class="exceptional-cars">EXCEPTIONAL CARS</p>
+      <p class="exceptional-experience">EXCEPTIONAL EXPERIENCE.</p>
+      <p class="find-your">FIND YOUR</p>
+      <p class="perfect-match">PERFECT MATCH </p>
+      <p class="shop-quality">shop our wide selection of quality new</p>
+      <p class="pre-owned">and pre-owned vehicles</p>
+
+      <div class="button-page">
+        <p class="buttons">BROWSE INVENTORY</p>
+        <p class="buttons">GET PRE-APPROVED</p>
+      </div>
+    </div>
+    <div class="types-brands">
+      SEARCH INVENTORY
+      <div>
+        <P>
+          Make
+        </P>
+        <input class="placeholder" type="text" placeholder="Any Make">
+      </div>
+      <div>
+        <P>
+          Model
+        </P>
+        <input  class="placeholder"  type="text" placeholder="Any Model">
+      </div>
+      <div>
+        <p>
+          Body Style
+        </p>
+        <input  class="placeholder"  type="text" placeholder="Any Body Style">
+      </div>
+      <div>
+        <p>Make Price</p>
+        <input  class="placeholder"  type="text" placeholder="Any Price">
+      </div>
+      <div class="search-advance">
+         <input  class="placeholder-search"  type="text" placeholder="SEARCH">
+        <p> Advance Search</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="shop-inven">
+    SHOP OUR INVENTORY
+  </p>
+  <p class="popular-picks">
+    POPULAR PICKS
+  </p>
+
+  <div class="brands">
+    <a class="car-types" href="all vehicles">ALL VEHICLES</a>
+    <a class="car-types" href="sedans">SEDANS</a>
+    <a class="car-types" href="suvs">SUVS</a>
+    <a class="car-types" href="trucks">TRUCKS</a>
+    <a class="car-types" href="couples">COUPLES</a>
+    <a class="car-types" href="hybrids">HYBRIDS</a>
+  </div>
+
+  <div class="container-cars">
+    <div class="brands-container">
+      <img class="cars-avaliable" src="images/fer.jpg" alt="">
+      <p class="name-cars">2026 Lamborghini Aventador SVJ</p>
+      <p  class="cars-year">2026</p>
+      <p  class="cars-prices">&#36; 100,6734</p>
+      <p class="details-car">VIEW DETAILS</p>
+    </div>
+    <div class="brands-container">
+      <img class="cars-avaliable" src="images/hope.jpg" alt="">
+      <p class="name-cars">2026 Mercedes-Benz E-Class (W213)</p>
+      <p  class="cars-year">2026</p>
+      <p  class="cars-prices">&#36; 80,432</p>
+      <p class="details-car">VIEW DETAILS</p>
+    </div>
+    <div class="brands-container">
+      <img class="cars-avaliable" src="images/core.jpg" alt="" height="">
+      <p class="name-cars">2026 Cadillac Escalade</p>
+      <p  class="cars-year">2026</p>
+      <p class="cars-prices">&#36; 70,5646</p>
+      <p class="details-car">VIEW DETAILS</p>
+    </div>
+    <div class="brands-container">
+      <img class="cars-avaliable" src="images/cyber.jpg" alt="" height="">
+      <p class="name-cars">2026 Polestar 5</p>
+      <p class="cars-year">2026</p>
+      <p  class="cars-prices">&#36; 90,9878</p>
+      <p class="details-car">VIEW DETAILS</p>
+    </div>
+  </div>
+
+
+   <div class="container-second">
+    <div class="brands-second">
+      <img class="cars-avaliable" src="images/cybertruck.jpg" alt="">
+      <p class="name-cars">2026 Tesla Model S Plaid.</p>
+      <p  class="cars-year">2026</p>
+      <p  class="cars-prices">&#36; 100,6734</p>
+      <p class="details-car">VIEW DETAILS</p>
+    </div>
+    <div class="brands-second">
+      <img class="cars-avaliable" src="images/rolls.jpg" alt="">
+      <p class="name-cars">2026 Rolls-Royce Spectre</p>
+      <p  class="cars-year">2026</p>
+      <p  class="cars-prices">&#36; 170,432</p>
+      <p class="details-car">VIEW DETAILS</p>
+    </div>
+    <div class="brands-second">
+      <img class="cars-avaliable" src="images/lumma.jpg" alt="" height="">
+      <p class="name-cars">2026 Range Rover L460</p>
+      <p  class="cars-year">2026</p>
+      <p class="cars-prices">&#36; 80,5646</p>
+      <p class="details-car">VIEW DETAILS</p>
+    </div>
+    <div class="brands-second">
+      <img class="cars-avaliable" src="images/lambo.jpg" alt="" height="">
+      <p class="name-cars">2026 Lamborghini Urus</p>
+      <p class="cars-year">2026</p>
+      <p  class="cars-prices">&#36; 200,9878</p>
+      <p class="details-car">VIEW DETAILS</p>
+    </div>
+  </div>
+
+<div class="inven">
+<button class="inventory">
+     VIEW ALL  INVENTORY
+  </button>
+</div>
+  
+   
+</body>
+</html>

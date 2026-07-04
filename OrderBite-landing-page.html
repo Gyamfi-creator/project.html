@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodly</title>
+ <style>
+ 
+  .body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("images/landing-page.jpg");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4;
+  z-index: -1;
+}
+.grid-container {
+  position: relative;
+  display:flex;
+}
+.img-food {
+  width: 200px;
+  height:200px;
+  justify-self: center;
+  margin-left: 530px;
+  margin-top: 100px;
+  border-radius: 100px;
+  opacity: 0.8;}
+  
+  .text {
+  font-size: 30px;
+  font-weight: bold;
+  position: absolute;
+  top: 100%;
+  left: 35%;
+  color: green;}
+
+  .text2{
+    position: absolute;
+    top: 130%;
+    left: 33%;
+    color: green;
+  }
+
+  .button-div{
+    position: absolute;
+    top: 160%;
+    left: 38%;
+  }
+
+
+  .explore-button{
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    width: 300px;
+    height: 70px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    color:green;
+    box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  .explore-button:hover{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: larger;
+  }
+  .text2 {
+  animation: fadeIn 2s ease-in;
+  animation-delay: 1s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+ </style>
+    
+</head>
+<body class="body">
+  <div class="grid-container">
+    <div>
+      <img src="images/icon-page.jpg" alt="Food 1" class="img-food">
+    </div>
+    <div class="text
+      Fast delivery at your doorstep
+    </div>
+    
+    <div class="text2">
+      Home delivery and online reservation system for restaurants and cafe.
+    </div>
+    <div class="button-div">
+      <button class="explore-button">
+        Let's Explore
+      </button>
+    </div>
+  </div>
+</body>
+</html>
